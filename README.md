@@ -52,7 +52,11 @@ python scripts/02_clean_messy.py
 python scripts/03_load_postgres.py
 python scripts/04_build_marts.py
 ```
-Then in Power BI: Get Data → PostgreSQL database → `localhost` / `ecommerce` → select the `marts` views.
+Then in Power BI: Get Data → PostgreSQL database → `localhost` / `E-commerce` → select the `marts` views.
 
 ## Results
-<!-- Add dashboard screenshots here -->
+![Sales overview](screenshots/E-commerce Sales Overview.png)
+![Customers & operations](screenshots/Customers & Operations.png)
+![Global sales](screenshots/Global Sales (usd).png)
+![Data quality](screenshots/Data Quality & Public Health.png)
+![Data model](screenshots/Data Model.png)
